@@ -16,10 +16,10 @@ RUN curl -fsSL -o /tmp/go.tar.gz "https://go.dev/dl/go${GO_VERSION}.linux-amd64.
 # Stage 2: install npm packages & OpenCode v2 CLI into /npm-global
 FROM ${HERMES_IMAGE} AS npm-builder
 
-ARG OPENCODE_VERSION=2.4.2
+ARG OPENCODE_VERSION=2.4.3
 ARG PI_CODING_AGENT_VERSION=1.7.0
 ARG PI_SUBAGENTS_VERSION=0.90.0
-ARG PI_WEBUI_VERSION=0.11.3
+ARG PI_WEBUI_VERSION=0.11.6
 
 USER root
 RUN npm install -g --prefix /npm-global \
