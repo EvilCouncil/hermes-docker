@@ -1,4 +1,4 @@
-ARG HERMES_VERSION=1.0.0
+ARG HERMES_VERSION=1.1.0
 ARG HERMES_IMAGE=nousresearch/hermes-agent:v${HERMES_VERSION}
 
 # Stage 1: install official Go toolchain
@@ -16,10 +16,10 @@ RUN curl -fsSL -o /tmp/go.tar.gz "https://go.dev/dl/go${GO_VERSION}.linux-amd64.
 # Stage 2: install npm packages & OpenCode v2 CLI into /npm-global
 FROM ${HERMES_IMAGE} AS npm-builder
 
-ARG OPENCODE_VERSION=2.4.6
-ARG PI_CODING_AGENT_VERSION=1.8.0
-ARG PI_SUBAGENTS_VERSION=0.90.0
-ARG PI_WEBUI_VERSION=0.11.6
+ARG OPENCODE_VERSION=2.6.7
+ARG PI_CODING_AGENT_VERSION=1.11.0
+ARG PI_SUBAGENTS_VERSION=0.91.0
+ARG PI_WEBUI_VERSION=0.12.4
 
 USER root
 RUN npm install -g --prefix /npm-global \
